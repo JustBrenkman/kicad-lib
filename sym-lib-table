@@ -3,4 +3,5 @@
   (lib (name "isolated_opamps")(type "KiCad")(uri "${KIPRJMOD}/symbols/isolated_opamps.kicad_sym")(options "")(descr ""))
   (lib (name "gate_drivers")(type "KiCad")(uri "${KIPRJMOD}/symbols/gate_drivers.kicad_sym")(options "")(descr ""))
   (lib (name "sic_mosfet")(type "KiCad")(uri "${KIPRJMOD}/symbols/sic_mosfet.kicad_sym")(options "")(descr ""))
+  (lib (name "battery_protection")(type "KiCad")(uri "${KIPRJMOD}/symbols/battery_protection.kicad_sym")(options "")(descr "Battery protection ICs"))
 )
