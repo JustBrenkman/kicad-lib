@@ -1,0 +1,298 @@
+(footprint "IDC_4x4x40_8f_shielded"
+	(version 20260206)
+	(generator "generate_idc.py")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Interdigitated capacitor soil-moisture sensor, W=0.4mm G=0.4mm L=40mm, 8 finger pairs, 12.4x42.2mm, driven back shield")
+	(tags "IDC interdigitated capacitor sensor FDC2114 soil moisture")
+	(property "Reference" "REF**"
+		(at 0 -22.25 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "5eedadd5-d3ae-464a-86a4-c22b95aabb72")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "IDC_4x4x40_8f_shielded"
+		(at 0 22.25 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "378fee94-df96-44b1-80ac-63de1b8dca74")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Interdigitated capacitor soil-moisture sensor, W=0.4mm G=0.4mm L=40mm, 8 finger pairs, 12.4x42.2mm, driven back shield"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e543fad2-018c-4988-bdff-65b223e5b056")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -6 -20.4)
+		(end -6 19.8)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "b53a50e1-1bfd-4dbc-89cd-ba3409781d94")
+	)
+	(fp_line
+		(start -5.2 20.4)
+		(end -5.2 -19.8)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "cb9bff9d-1752-4f0f-9d98-a208c951783d")
+	)
+	(fp_line
+		(start -4.4 -20.4)
+		(end -4.4 19.8)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "af629b42-4167-461e-9192-12eba021581d")
+	)
+	(fp_line
+		(start -3.6 20.4)
+		(end -3.6 -19.8)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "a78859a7-c961-4c7f-87d9-de45b2a64e40")
+	)
+	(fp_line
+		(start -2.8 -20.4)
+		(end -2.8 19.8)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "f1d0f120-9c85-4360-a070-f9055be66a22")
+	)
+	(fp_line
+		(start -2 20.4)
+		(end -2 -19.8)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "c56bc89c-437c-424c-977b-29853badf977")
+	)
+	(fp_line
+		(start -1.2 -20.4)
+		(end -1.2 19.8)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "d2422d88-588b-496c-be14-584495296547")
+	)
+	(fp_line
+		(start -0.4 20.4)
+		(end -0.4 -19.8)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "5aca8440-93ff-4ba3-9ec7-27be31c8e32a")
+	)
+	(fp_line
+		(start 0.4 -20.4)
+		(end 0.4 19.8)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "38fa2ed8-c5bd-46c9-87fe-d385dbbb3b00")
+	)
+	(fp_line
+		(start 1.2 20.4)
+		(end 1.2 -19.8)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "85b65d66-072a-41d4-bd3f-1777f7d6b1f9")
+	)
+	(fp_line
+		(start 2 -20.4)
+		(end 2 19.8)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "b03a9bef-2f61-4a74-a072-b4b2de24ac66")
+	)
+	(fp_line
+		(start 2.8 20.4)
+		(end 2.8 -19.8)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "75a1884e-038b-4d3c-97a8-59bc237525b1")
+	)
+	(fp_line
+		(start 3.6 -20.4)
+		(end 3.6 19.8)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "ef70eee9-a66a-49a7-b3b9-15b1ee74f49b")
+	)
+	(fp_line
+		(start 4.4 20.4)
+		(end 4.4 -19.8)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "23937d55-3c20-4ab6-b27c-5b2d60c4bc10")
+	)
+	(fp_line
+		(start 5.2 -20.4)
+		(end 5.2 19.8)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "16f826e4-2c66-4064-93f2-559e1982663a")
+	)
+	(fp_line
+		(start 6 20.4)
+		(end 6 -19.8)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "8771a71b-10a9-4f9b-afb8-b01ff1052e4c")
+	)
+	(fp_line
+		(start -6.2 -20.6)
+		(end 6.2 -20.6)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "d29e8bd5-a736-4c15-b937-e9872c713bdf")
+	)
+	(fp_line
+		(start -6.2 20.6)
+		(end 6.2 20.6)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "fe9a938d-e23e-4fcb-aa4f-3b5bb849f871")
+	)
+	(pad "1" smd rect
+		(at 0 -20.6)
+		(size 1 1)
+		(layers "F.Cu" "F.Mask")
+		(uuid "0f7d1510-4119-41a1-9dc8-73389bc6c529")
+	)
+	(pad "2" smd rect
+		(at 0 20.6)
+		(size 1 1)
+		(layers "F.Cu" "F.Mask")
+		(uuid "84932064-30f7-4e6a-8536-9e1e38d8aad8")
+	)
+	(pad "3" smd rect
+		(at 0 0)
+		(size 12.4 41.6)
+		(layers "B.Cu" "B.Mask")
+		(uuid "d3456272-f862-4c07-abfb-214e6918b92a")
+	)
+	(fp_rect
+		(start -6.9 -21.6)
+		(end 6.9 21.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "d1c09c93-8b58-4a77-a8a6-eb2f0bb63772")
+	)
+	(fp_rect
+		(start -6.4 -21.1)
+		(end 6.4 21.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "25840afe-7b0f-4c8b-992e-7abecf1d50b1")
+	)
+	(fp_rect
+		(start -6.55 -21.25)
+		(end 6.55 21.25)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "c6875770-a8ff-4697-b559-9c5681688865")
+	)
+	(fp_line
+		(start -6.55 -21.65)
+		(end -6.55 -21.25)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "65148a0e-de76-4fd2-9141-6fe61d6696eb")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -22.25 0)
+		(layer "F.Fab")
+		(uuid "f76e19e2-80fc-45c6-b57d-b6fc5571ced5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+)
