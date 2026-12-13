@@ -1,0 +1,258 @@
+(footprint "Wurth_750318525_EPQ13"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Wurth 750318525 flyback transformer, EPQ13, 18.25x13.97x14.5mm max. Pins count clockwise from above, pin 1 bottom left, https://www.we-online.com/catalog/datasheet/750318525.pdf")
+	(tags "Wurth WE-FLYTI flyback transformer PoE")
+	(property "Reference" "REF**"
+		(at 0 -8.25 0)
+		(layer "F.SilkS")
+		(uuid "ef3a95b3-3a13-401c-bd85-6a0e19363484")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Wurth_750318525_EPQ13"
+		(at 0 8.25 0)
+		(layer "F.Fab")
+		(uuid "32d57b54-ac50-40a9-982e-46f38f7acd65")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2afb98f9-afa9-495a-be09-10ee23c16660")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9e608cf0-0b13-44df-b48c-95a0ed5120f8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -6.75 -7.1)
+		(end 6.75 -7.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "81bce8d2-b0da-4b30-9dbe-92793e2dd2e7")
+	)
+	(fp_line
+		(start -6.75 7.1)
+		(end 6.75 7.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7a62e270-4abb-4482-9bab-1842cdb8d482")
+	)
+	(fp_circle
+		(center -8.2 6.1)
+		(end -8.05 6.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "082cd981-74c3-4b2c-97a5-b61364018f62")
+	)
+	(fp_line
+		(start -9.5 -7.25)
+		(end 9.5 -7.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "25647375-210b-4604-8832-e65bfabf2786")
+	)
+	(fp_line
+		(start -9.5 7.25)
+		(end -9.5 -7.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a32fd7e8-fbc6-44a5-9711-f9e16bb20dbe")
+	)
+	(fp_line
+		(start 9.5 -7.25)
+		(end 9.5 7.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "74804c7e-8dd1-44cc-b1db-800db5ea387b")
+	)
+	(fp_line
+		(start 9.5 7.25)
+		(end -9.5 7.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "830d5ab1-8dd6-4d6c-a7ca-436c2d9f14f6")
+	)
+	(fp_line
+		(start -6.75 -6.985)
+		(end 6.75 -6.985)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d9401407-4757-4ead-8dde-02bf7c7f1833")
+	)
+	(fp_line
+		(start -6.75 5.985)
+		(end -6.75 -6.985)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "93f6ec56-2b84-4731-a499-af141bab9d78")
+	)
+	(fp_line
+		(start -6.75 5.985)
+		(end -5.75 6.985)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7bf7ffe6-bd9f-4a70-ab06-06f687b1346a")
+	)
+	(fp_line
+		(start 6.75 -6.985)
+		(end 6.75 6.985)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8fcc7836-f23b-4e78-ae5e-8ff08640030a")
+	)
+	(fp_line
+		(start 6.75 6.985)
+		(end -5.75 6.985)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "577f6040-576a-42ce-b005-efdcdb8fdc77")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "ac83690f-62e8-4976-99f8-6955c838d392")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -8.2 5)
+		(size 2.08 1.31)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a29a9c9a-e606-451e-916c-c818cec2743b")
+	)
+	(pad "2" smd rect
+		(at -8.2 2.5)
+		(size 2.08 1.31)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "42593460-2569-4986-950f-b4caa1439985")
+	)
+	(pad "3" smd rect
+		(at -8.2 0)
+		(size 2.08 1.31)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "44b81076-1358-4f54-862b-09a325dd0760")
+	)
+	(pad "4" smd rect
+		(at -8.2 -2.5)
+		(size 2.08 1.31)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "593d1c4b-c9ed-4239-a9a3-f7f9cc068784")
+	)
+	(pad "5" smd rect
+		(at -8.2 -5)
+		(size 2.08 1.31)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "971c369d-db3e-4f73-8280-d5dcc9f476d1")
+	)
+	(pad "6" smd rect
+		(at 8.2 -5)
+		(size 2.08 1.31)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "5040e6f4-9947-4a6a-84d7-0299dc138522")
+	)
+	(pad "7" smd rect
+		(at 8.2 -2.5)
+		(size 2.08 1.31)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c1bec78c-76bc-4059-9285-28af52134ea2")
+	)
+	(pad "8" smd rect
+		(at 8.2 0)
+		(size 2.08 1.31)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "8bd6802d-692a-4167-b3d3-b8d7131e6b7f")
+	)
+	(pad "9" smd rect
+		(at 8.2 2.5)
+		(size 2.08 1.31)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "aae28751-92ff-40a5-91a8-025d4e3cf013")
+	)
+	(pad "10" smd rect
+		(at 8.2 5)
+		(size 2.08 1.31)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6a0242b6-10cf-418c-b684-26c79873450a")
+	)
+	(embedded_fonts no)
+	(model "../../3dmodels/Wurth.3dshapes/Wurth_750318525_EPQ13.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
