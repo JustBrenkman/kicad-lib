@@ -1,3 +1,4 @@
 IPN,MPN,Manufacturer,Description,Symbol,Footprint,Datasheet
 ICS-0001-0001,TPS2121RUXR,Texas Instruments,"Dual input power multiplexer, 2.8-22V, 4.5A",Texas_Instruments:TPS2121RUXR,Texas_Instruments:Texas_RUX0012A_VQFN-HR-12_2x2.5mm_P0.5mm,https://www.ti.com/lit/ds/symlink/tps2121.pdf
-ICS-0002-0001,TPS23758RJJR,Texas Instruments,"802.3at Type 1 PoE PD with no-opto flyback controller",Texas_Instruments:TPS23758RJJR,Texas_Instruments:Texas_RJJ0023B_VSON-23-1EP_4x6mm_P0.4mm_EP1.9x5.5mm,https://www.ti.com/lit/ds/symlink/tps23758.pdf
+ICS-0002-0001,TPS23758RJJR,Texas Instruments,802.3at Type 1 PoE PD with no-opto flyback controller,Texas_Instruments:TPS23758RJJR,Texas_Instruments:Texas_RJJ0023B_VSON-23-1EP_4x6mm_P0.4mm_EP1.9x5.5mm,https://www.ti.com/lit/ds/symlink/tps23758.pdf
+ICS-0003-0001,LAN8742AI-CZ-TR,Microchip,"10/100 Ethernet PHY, RMII, -40 to 85C, VQFN-24",Interface_Ethernet:LAN8742A,Microchip:VQFN-24-1EP_4x4mm_P0.5mm_EP2.5x2.5mm,https://ww1.microchip.com/downloads/en/DeviceDoc/DS_LAN8742_00001989A.pdf
