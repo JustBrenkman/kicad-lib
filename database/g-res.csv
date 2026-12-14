@@ -1,0 +1,8 @@
+IPN,MPN,Manufacturer,Description,Symbol,Footprint,Datasheet
+RES-0402-1002,RC0402FR-0710KL,Yageo,10k 1% 1/16W 0402 thick film resistor,Device:R_Small_US,Resistor_SMD:R_0402_1005Metric,https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C60491
+RES-0402-1003,RC0402FR-07100KL,Yageo,100k 1% 1/16W 0402 thick film resistor,Device:R_Small_US,Resistor_SMD:R_0402_1005Metric,https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C60491
+RES-0402-1004,RC0402FR-071ML,Yageo,1M 1% 1/16W 0402 thick film resistor,Device:R_Small_US,Resistor_SMD:R_0402_1005Metric,https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C60491
+RES-0402-1622,RC0402FR-0716K2L,Yageo,16.2k 1% 1/16W 0402 thick film resistor,Device:R_Small_US,Resistor_SMD:R_0402_1005Metric,https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C60491
+RES-0402-2212,RC0402FR-0722K1L,Yageo,22.1k 1% 1/16W 0402 thick film resistor,Device:R_Small_US,Resistor_SMD:R_0402_1005Metric,https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C60491
+RES-0402-4992,RC0402FR-0749K9L,Yageo,49.9k 1% 1/16W 0402 thick film resistor,Device:R_Small_US,Resistor_SMD:R_0402_1005Metric,https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C60491
+RES-0805-0000,AC0805FR-070RL,Yageo,"0 ohm 0805 jumper, 2A, 50mohm max",Device:R_Small_US,Resistor_SMD:R_0805_2012Metric,https://datasheet.lcsc.com/datasheet/pdf/3511efb0564cb1711d9237ab09d6e97b.pdf?productCode=C174076

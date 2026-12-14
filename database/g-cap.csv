@@ -1,0 +1,5 @@
+IPN,MPN,Manufacturer,Description,Symbol,Footprint,Datasheet
+CAP-0001-0104,CL05B104KO5NNNC,Samsung Electro-Mechanics,100nF 10% 16V X7R 0402,Device:C_Small,Capacitor_SMD:C_0402_1005Metric,https://www.lcsc.com/datasheet/C1525.pdf
+CAP-0002-0103,CC0402KRX7R9BB103,Yageo,10nF 10% 50V X7R 0402,Device:C_Small,Capacitor_SMD:C_0402_1005Metric,https://www.lcsc.com/datasheet/C60133.pdf
+CAP-0003-0106,CL21B106KOQNNNE,Samsung Electro-Mechanics,10uF 10% 16V X7R 0805,Device:C_Small,Capacitor_SMD:C_0805_2012Metric,https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C95841
+CAP-0003-0475,CC0805KKX7R7BB475,Yageo,4.7uF 10% 16V X7R 0805,Device:C_Small,Capacitor_SMD:C_0805_2012Metric,https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C277499
