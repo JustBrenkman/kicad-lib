@@ -1,0 +1,2 @@
+IPN,MPN,Manufacturer,Description,Symbol,Footprint,Datasheet
+MEM-0001-0001,W25Q128JVPIQ,Winbond,"128Mbit quad SPI NOR flash, 2.7-3.6V, QE fixed, WSON-8 6x5mm",Memory_Flash:W25Q128JVP,Package_SON:WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4.3mm,https://www.winbond.com/resource-files/W25Q128JV%20RevI%2008232021%20Plus.pdf
