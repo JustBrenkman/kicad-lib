@@ -3,3 +3,6 @@ CAP-0001-0104,CL05B104KO5NNNC,Samsung Electro-Mechanics,100nF 10% 16V X7R 0402,D
 CAP-0002-0103,CC0402KRX7R9BB103,Yageo,10nF 10% 50V X7R 0402,Device:C_Small,Capacitor_SMD:C_0402_1005Metric,https://www.lcsc.com/datasheet/C60133.pdf
 CAP-0003-0106,CL21B106KOQNNNE,Samsung Electro-Mechanics,10uF 10% 16V X7R 0805,Device:C_Small,Capacitor_SMD:C_0805_2012Metric,https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C95841
 CAP-0003-0475,CC0805KKX7R7BB475,Yageo,4.7uF 10% 16V X7R 0805,Device:C_Small,Capacitor_SMD:C_0805_2012Metric,https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C277499
+CAP-0004-0120,CC0402JRNPO9BN120,Yageo,12pF 5% 50V C0G 0402,Device:C_Small,Capacitor_SMD:C_0402_1005Metric,https://www.lcsc.com/datasheet/C106201.pdf
+CAP-0005-0105,CL10B105KO8NNNC,Samsung Electro-Mechanics,1uF 10% 16V X7R 0603,Device:C_Small,Capacitor_SMD:C_0603_1608Metric,https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C59782
+CAP-0006-0225,CL10B225KP8NNNC,Samsung Electro-Mechanics,2.2uF 10% 10V X7R 0603,Device:C_Small,Capacitor_SMD:C_0603_1608Metric,https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C59782

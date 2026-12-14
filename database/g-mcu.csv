@@ -1,0 +1,2 @@
+IPN,MPN,Manufacturer,Description,Symbol,Footprint,Datasheet
+MCU-0001-0001,STM32H743VIH6,STMicroelectronics,"Cortex-M7 480MHz 2MB flash 1MB RAM, TFBGA-100",MCU_ST_STM32H7:STM32H743VIHx,Package_BGA:TFBGA-100_8x8mm_Layout10x10_P0.8mm,https://www.st.com/resource/en/datasheet/stm32h743vi.pdf

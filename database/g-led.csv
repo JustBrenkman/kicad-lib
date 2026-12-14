@@ -1,0 +1,4 @@
+IPN,MPN,Manufacturer,Description,Symbol,Footprint,Datasheet
+LED-0001-0001,XL-1608UGC-04,XINGLIGHT,"Green 525nm LED, 0603",Device:LED_Small,LED_SMD:LED_0603_1608Metric,https://datasheet.lcsc.com/datasheet/pdf/6b7293b42c3b9e043993e4b0f98f47bf.pdf?productCode=C965804
+LED-0001-0002,XL-1608UBC-04,XINGLIGHT,"Blue 470nm LED, 0603",Device:LED_Small,LED_SMD:LED_0603_1608Metric,https://datasheet.lcsc.com/datasheet/pdf/399b5621ad7d893d62c6cc75a71fb1c5.pdf?productCode=C965807
+LED-0001-0003,XL-1608UYC-06,XINGLIGHT,"Yellow 590nm LED, 0603",Device:LED_Small,LED_SMD:LED_0603_1608Metric,https://datasheet.lcsc.com/datasheet/pdf/7f901fe5e60916d931e3057e0dae738b.pdf?productCode=C965802

@@ -1,0 +1,3 @@
+IPN,MPN,Manufacturer,Description,Symbol,Footprint,Datasheet
+CON-0001-0001,FTSH-105-01-L-DV-K-TR,Samtec,10-pin 1.27mm SWD header with keying shroud,Connector:Conn_ARM_JTAG_SWD_10,Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD,https://suddendocs.samtec.com/prints/ftsh-1xx-xx-xxx-dv-xxx-footprint.pdf
+CON-0002-0001,SM03B-SRSS-TB(LF)(SN),JST,"3-pin 1mm SH connector, side entry",Connector_Generic_MountingPin:Conn_01x03_MountingPin,Connector_JST:JST_SH_SM03B-SRSS-TB_1x03-1MP_P1.00mm_Horizontal,https://datasheet.lcsc.com/datasheet/pdf/e03a82bcc66e3c3589917313e54d45e2.pdf?productCode=C160403
