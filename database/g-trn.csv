@@ -1,0 +1,2 @@
+IPN,MPN,Manufacturer,Description,Symbol,Footprint,Datasheet
+TRN-0001-0001,CSD17579Q3A,Texas Instruments,"30V 10.2mR N-channel MOSFET, VSON-8 3.3x3.3mm",Transistor_FET:CSD17577Q3A,Package_SON:VSON-8_3.3x3.3mm_P0.65mm_NexFET,https://www.ti.com/lit/ds/symlink/csd17579q3a.pdf

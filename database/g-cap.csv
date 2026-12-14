@@ -1,13 +1,24 @@
 IPN,MPN,Manufacturer,Description,Symbol,Footprint,Datasheet
 CAP-0001-0104,CL05B104KO5NNNC,Samsung Electro-Mechanics,100nF 10% 16V X7R 0402,Device:C_Small,Capacitor_SMD:C_0402_1005Metric,https://www.lcsc.com/datasheet/C1525.pdf
 CAP-0002-0103,CC0402KRX7R9BB103,Yageo,10nF 10% 50V X7R 0402,Device:C_Small,Capacitor_SMD:C_0402_1005Metric,https://www.lcsc.com/datasheet/C60133.pdf
+CAP-0002-0222,CC0402KRX7R9BB222,Yageo,2.2nF 10% 50V X7R 0402 ceramic capacitor,Device:C_Small,Capacitor_SMD:C_0402_1005Metric,https://www.yageo.com/upload/media/product/products/datasheet/mlcc/UPY-GPHC_X7R_6.3V-to-250V_24.pdf
+CAP-0002-0223,CC0402KRX7R9BB223,Yageo,22nF 10% 50V X7R 0402 ceramic capacitor,Device:C_Small,Capacitor_SMD:C_0402_1005Metric,https://www.yageo.com/upload/media/product/products/datasheet/mlcc/UPY-GPHC_X7R_6.3V-to-250V_24.pdf
 CAP-0002-0471,CC0402KRX7R9BB471,Yageo,470pF 10% 50V X7R 0402 ceramic capacitor,Device:C_Small,Capacitor_SMD:C_0402_1005Metric,https://www.yageo.com/upload/media/product/products/datasheet/mlcc/UPY-GPHC_X7R_6.3V-to-250V_24.pdf
+CAP-0002-0682,CC0402KRX7R9BB682,Yageo,6.8nF 10% 50V X7R 0402 ceramic capacitor,Device:C_Small,Capacitor_SMD:C_0402_1005Metric,https://www.yageo.com/upload/media/product/products/datasheet/mlcc/UPY-GPHC_X7R_6.3V-to-250V_24.pdf
 CAP-0003-0106,CL21B106KOQNNNE,Samsung Electro-Mechanics,10uF 10% 16V X7R 0805,Device:C_Small,Capacitor_SMD:C_0805_2012Metric,https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C95841
 CAP-0003-0475,CC0805KKX7R7BB475,Yageo,4.7uF 10% 16V X7R 0805,Device:C_Small,Capacitor_SMD:C_0805_2012Metric,https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C277499
 CAP-0004-0120,CC0402JRNPO9BN120,Yageo,12pF 5% 50V C0G 0402,Device:C_Small,Capacitor_SMD:C_0402_1005Metric,https://www.lcsc.com/datasheet/C106201.pdf
 CAP-0004-0150,CC0402JRNPO9BN150,Yageo,15pF 5% 50V C0G 0402 ceramic capacitor,Device:C_Small,Capacitor_SMD:C_0402_1005Metric,https://www.yageo.com/upload/media/product/products/datasheet/mlcc/UPY-GP_NP0_16V-to-50V_18.pdf
+CAP-0004-0220,CC0402JRNPO9BN220,Yageo,22pF 5% 50V C0G 0402 ceramic capacitor,Device:C_Small,Capacitor_SMD:C_0402_1005Metric,https://www.yageo.com/upload/media/product/products/datasheet/mlcc/UPY-GP_NP0_16V-to-50V_18.pdf
 CAP-0004-0479,0402CG4R7C500NT,FH (Fenghua),4.7pF 50V C0G +-0.25pF 0402 ceramic capacitor,Device:C_Small,Capacitor_SMD:C_0402_1005Metric,https://www.lcsc.com/product-detail/C1569.html
 CAP-0005-0105,CL10B105KO8NNNC,Samsung Electro-Mechanics,1uF 10% 16V X7R 0603,Device:C_Small,Capacitor_SMD:C_0603_1608Metric,https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C59782
 CAP-0006-0225,CL10B225KP8NNNC,Samsung Electro-Mechanics,2.2uF 10% 10V X7R 0603,Device:C_Small,Capacitor_SMD:C_0603_1608Metric,https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C59782
 CAP-0007-0103,CC0603KRX7R0BB103,Yageo,10nF 10% 100V X7R 0603 ceramic capacitor,Device:C_Small,Capacitor_SMD:C_0603_1608Metric,https://www.yageo.com/upload/media/product/products/datasheet/mlcc/UPY-GPHC_X7R_6.3V-to-250V_24.pdf
+CAP-0007-0104,GRM188R72A104KA35D,Murata,100nF 10% 100V X7R 0603 ceramic capacitor,Device:C_Small,Capacitor_SMD:C_0603_1608Metric,https://datasheet.lcsc.com/datasheet/pdf/a4d1e2744bd5d44ba57842651a3fd598.pdf
 CAP-0008-0102,CC1206KKX7RDBB102,Yageo,1nF 10% 2kV X7R 1206 ceramic capacitor,Device:C_Small,Capacitor_SMD:C_1206_3216Metric,https://www.yageo.com/upload/media/product/products/datasheet/mlcc/UPY-GP_X7R_HV.pdf
+CAP-0009-0224,CC0805KKX7R0BB224,Yageo,220nF 10% 100V X7R 0805 ceramic capacitor,Device:C_Small,Capacitor_SMD:C_0805_2012Metric,https://www.yageo.com/upload/media/product/products/datasheet/mlcc/UPY-GPHC_X7R_6.3V-to-250V_24.pdf
+CAP-0010-0105,CC0805KKX7R9BB105,Yageo,1uF 10% 50V X7R 0805 ceramic capacitor,Device:C_Small,Capacitor_SMD:C_0805_2012Metric,https://www.yageo.com/upload/media/product/products/datasheet/mlcc/UPY-GPHC_X7R_6.3V-to-250V_24.pdf
+CAP-0011-0335,C2012X7R1E335KT000N,TDK,3.3uF 10% 25V X7R 0805 ceramic capacitor,Device:C_Small,Capacitor_SMD:C_0805_2012Metric,https://datasheet.lcsc.com/datasheet/pdf/06426b85ebb03c679dafd62391780255.pdf
+CAP-0012-0106,FS32X106K101EGG,PSA,10uF 10% 100V X7R 1210 ceramic capacitor,Device:C_Small,Capacitor_SMD:C_1210_3225Metric,https://datasheet.lcsc.com/datasheet/pdf/18a0c9f8bf4d73d021cc722eccd020e0.pdf
+CAP-0012-0225,CGA6N3X7R2A225KT0Y0U,TDK,2.2uF 10% 100V X7R 1210 ceramic capacitor,Device:C_Small,Capacitor_SMD:C_1210_3225Metric,https://datasheet.lcsc.com/datasheet/pdf/b14bf2a960f4d5ca177fe04a5511bcf7.pdf
+CAP-0013-0226,CL32B226KOJNNNE,Samsung Electro-Mechanics,22uF 10% 16V X7R 1210 ceramic capacitor,Device:C_Small,Capacitor_SMD:C_1210_3225Metric,https://datasheet.lcsc.com/datasheet/pdf/61b8a52ad9f6bbda0838948a03e436a3.pdf

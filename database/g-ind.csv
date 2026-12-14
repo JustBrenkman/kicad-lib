@@ -3,3 +3,4 @@ IND-0001-0001,750318525,Wurth Elektronik,"PoE flyback transformer, 150uH, 6:1:1:
 IND-0002-0222,FNR4030S2R2MT,cjiang,"2.2uH 2.95A shielded power inductor, 4x4x3mm",Device:L,Inductor_SMD:L_Changjiang_FNR4030S,https://datasheet.lcsc.com/datasheet/pdf/a0b12ba9dfe6b9e66b6bb852b7c71c03.pdf?productCode=C167869
 IND-0003-0100,LQW18AN10NJ00D,Murata,10nH 5% 650mA 0603 wirewound RF inductor,Device:L_Small,Inductor_SMD:L_0603_1608Metric,https://datasheet.lcsc.com/datasheet/pdf/d18d069bcb310402631d9011b9a41597.pdf?productCode=C98067
 IND-0003-0270,LQW18AN27NJ00D,Murata,27nH 5% 440mA 0603 wirewound RF inductor,Device:L_Small,Inductor_SMD:L_0603_1608Metric,https://datasheet.lcsc.com/datasheet/pdf/d18d069bcb310402631d9011b9a41597.pdf?productCode=C98072
+IND-0004-0472,LQH32PN4R7NN0L,Murata,"4.7uH 1A 0.216R shielded power inductor, 1210",Device:L_Small,Inductor_SMD:L_1210_3225Metric,https://datasheet.lcsc.com/datasheet/pdf/44a4e9ab1339db8bb93aab8784c1896f.pdf

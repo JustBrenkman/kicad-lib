@@ -1,3 +1,12 @@
 IPN,MPN,Manufacturer,Description,Symbol,Footprint,Datasheet
 DIO-0001-0001,USBLC6-2P6,STMicroelectronics,"2-line ESD protection, 3.5pF, 5.25V",Power_Protection:USBLC6-2P6,Package_TO_SOT_SMD:SOT-666,https://datasheet.lcsc.com/datasheet/pdf/0d3a2ab954b34651a0695e7ccf534db0.pdf?productCode=C15999
 DIO-0002-0001,PGB1010603MR,Littelfuse,"ESD suppressor, 24V, 0.06pF, polymer, 0603",Device:D_TVS_Small,Diode_SMD:D_0603_1608Metric,https://datasheet.lcsc.com/datasheet/pdf/ebe7b4bc59b04e34aec4bf0d3670617f.pdf?productCode=C142698
+DIO-0003-0001,B72214S0231K101,TDK,"Metal oxide varistor S14K230, 230V AC, 14mm disc",Device:Varistor,Varistor:RV_Disc_D15.5mm_W4.7mm_P7.5mm,https://datasheet.lcsc.com/datasheet/pdf/08ce19f6880280c2a7b33c4a2f720d70.pdf
+DIO-0004-0001,SMCJ58CA,Jingdao,"58V bidirectional TVS, 1500W, 93.6V clamp, SMC",Device:D_TVS_Small,Diode_SMD:D_SMC,https://datasheet.lcsc.com/datasheet/pdf/30c536fe584d45c8d03dea9ed65a638b.pdf
+DIO-0005-0001,SMAJ58A,Littelfuse,"58V unidirectional TVS, 400W, 93.6V clamp, SMA",Device:D_Zener_Small,Diode_SMD:D_SMA,https://datasheet.lcsc.com/datasheet/pdf/bf298e2c0542e0172af23908598fa548.pdf
+DIO-0006-0001,MB6S,onsemi,"600V 0.5A bridge rectifier, 35A surge, TO-269AA",Diode_Bridge:MB6S,Package_TO_SOT_SMD:TO-269AA,https://datasheet.lcsc.com/datasheet/pdf/4c518687802f8de6ef360384be376843.pdf
+DIO-0007-0001,1N4148WS,JSCJ,"100V 150mA switching diode, SOD-323",Device:D_Small,Diode_SMD:D_SOD-323,https://datasheet.lcsc.com/datasheet/pdf/460cf88f750c4519b4ed435068ee729e.pdf
+DIO-0008-0001,RF071M2STR,ROHM,"200V 0.7A 12ns super fast diode, SOD-123F",Device:D_Small,Diode_SMD:D_SOD-123F,https://datasheet.lcsc.com/datasheet/pdf/6732b72df0464376af7fd280cd1bbe9b.pdf
+DIO-0009-0062,BZT52C6V2S,TWGMC,"6.2V 200mW zener, SOD-323",Device:D_Zener_Small,Diode_SMD:D_SOD-323,https://datasheet.lcsc.com/datasheet/pdf/d85d1b68459cdcfec77724e8d7da64c1.pdf
+DIO-0009-0120,MMSZ5242BS-7-F,Diodes Incorporated,"12V 200mW zener, SOD-323",Device:D_Zener_Small,Diode_SMD:D_SOD-323,https://datasheet.lcsc.com/datasheet/pdf/073edf23b0e02cfeb6a589873dbb1e03.pdf
+DIO-0010-0240,SMAZ24-13-F,Diodes Incorporated,"24V 1W zener, SMA",Device:D_Zener_Small,Diode_SMD:D_SMA,https://datasheet.lcsc.com/datasheet/pdf/cc6412513453b26615ae87468f11d42c.pdf
