@@ -1,3 +1,5 @@
 IPN,MPN,Manufacturer,Description,Symbol,Footprint,Datasheet
 IND-0001-0001,750318525,Wurth Elektronik,"PoE flyback transformer, 150uH, 6:1:1:2.25",Wurth:750318525,Wurth:Wurth_750318525_EPQ13,https://www.we-online.com/catalog/datasheet/750318525.pdf
 IND-0002-0222,FNR4030S2R2MT,cjiang,"2.2uH 2.95A shielded power inductor, 4x4x3mm",Device:L,Inductor_SMD:L_Changjiang_FNR4030S,https://datasheet.lcsc.com/datasheet/pdf/a0b12ba9dfe6b9e66b6bb852b7c71c03.pdf?productCode=C167869
+IND-0003-0100,LQW18AN10NJ00D,Murata,10nH 5% 650mA 0603 wirewound RF inductor,Device:L_Small,Inductor_SMD:L_0603_1608Metric,https://datasheet.lcsc.com/datasheet/pdf/d18d069bcb310402631d9011b9a41597.pdf?productCode=C98067
+IND-0003-0270,LQW18AN27NJ00D,Murata,27nH 5% 440mA 0603 wirewound RF inductor,Device:L_Small,Inductor_SMD:L_0603_1608Metric,https://datasheet.lcsc.com/datasheet/pdf/d18d069bcb310402631d9011b9a41597.pdf?productCode=C98072
