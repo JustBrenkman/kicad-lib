@@ -10,3 +10,4 @@ DIO-0008-0001,RF071M2STR,ROHM,"200V 0.7A 12ns super fast diode, SOD-123F",Device
 DIO-0009-0062,BZT52C6V2S,TWGMC,"6.2V 200mW zener, SOD-323",Device:D_Zener_Small,Diode_SMD:D_SOD-323,https://datasheet.lcsc.com/datasheet/pdf/d85d1b68459cdcfec77724e8d7da64c1.pdf
 DIO-0009-0120,MMSZ5242BS-7-F,Diodes Incorporated,"12V 200mW zener, SOD-323",Device:D_Zener_Small,Diode_SMD:D_SOD-323,https://datasheet.lcsc.com/datasheet/pdf/073edf23b0e02cfeb6a589873dbb1e03.pdf
 DIO-0010-0240,SMAZ24-13-F,Diodes Incorporated,"24V 1W zener, SMA",Device:D_Zener_Small,Diode_SMD:D_SMA,https://datasheet.lcsc.com/datasheet/pdf/cc6412513453b26615ae87468f11d42c.pdf
+DIO-0011-0001,MB6S-50MIL,MDD,"600V 1A bridge rectifier, 35A surge, MBS",Diode_Bridge:MB6S,Package_TO_SOT_SMD:TO-269AA,https://datasheet.lcsc.com/datasheet/pdf/d166b641999f7c4a86c69b88af3f89c6.pdf?productCode=C2487
