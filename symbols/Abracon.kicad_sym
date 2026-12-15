@@ -12,7 +12,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "J"
-			(at -7.62 15.24 0)
+			(at -7.62 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23,7 +23,7 @@
 			)
 		)
 		(property "Value" "ARJM11C7-104-AB-EW2"
-			(at -7.62 12.7 0)
+			(at -7.62 15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -105,8 +105,8 @@
 		)
 		(symbol "ARJM11C7-104-AB-EW2_0_1"
 			(rectangle
-				(start -7.62 11.43)
-				(end 7.62 -20.32)
+				(start -7.62 13.97)
+				(end 7.62 -27.94)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -136,7 +136,7 @@
 				)
 			)
 			(pin passive line
-				(at -10.16 5.08 0)
+				(at -10.16 7.62 0)
 				(length 2.54)
 				(name "TD-"
 					(effects
@@ -154,7 +154,7 @@
 				)
 			)
 			(pin passive line
-				(at -10.16 0 0)
+				(at -10.16 -7.62 0)
 				(length 2.54)
 				(name "RD+"
 					(effects
@@ -172,7 +172,7 @@
 				)
 			)
 			(pin passive line
-				(at -10.16 -5.08 0)
+				(at -10.16 -10.16 0)
 				(length 2.54)
 				(name "RD-"
 					(effects
@@ -190,7 +190,7 @@
 				)
 			)
 			(pin passive line
-				(at -10.16 7.62 0)
+				(at -10.16 12.7 0)
 				(length 2.54)
 				(name "CT"
 					(effects
@@ -208,7 +208,7 @@
 				)
 			)
 			(pin no_connect line
-				(at 7.62 -12.7 180)
+				(at 7.62 -17.78 180)
 				(length 2.54)
 				(hide yes)
 				(name "NC"
@@ -227,7 +227,7 @@
 				)
 			)
 			(pin passive line
-				(at 10.16 -2.54 180)
+				(at 10.16 0 180)
 				(length 2.54)
 				(name "VC1+"
 					(effects
@@ -245,7 +245,7 @@
 				)
 			)
 			(pin passive line
-				(at 10.16 -7.62 180)
+				(at 10.16 -5.08 180)
 				(length 2.54)
 				(name "VC1-"
 					(effects
@@ -263,7 +263,7 @@
 				)
 			)
 			(pin passive line
-				(at 10.16 7.62 180)
+				(at 10.16 10.16 180)
 				(length 2.54)
 				(name "VC2+"
 					(effects
@@ -281,7 +281,7 @@
 				)
 			)
 			(pin passive line
-				(at 10.16 2.54 180)
+				(at 10.16 5.08 180)
 				(length 2.54)
 				(name "VC2-"
 					(effects
@@ -299,7 +299,7 @@
 				)
 			)
 			(pin passive line
-				(at -10.16 -15.24 0)
+				(at -10.16 -17.78 0)
 				(length 2.54)
 				(name "LED_R_A"
 					(effects
@@ -317,7 +317,7 @@
 				)
 			)
 			(pin passive line
-				(at -10.16 -17.78 0)
+				(at -10.16 -22.86 0)
 				(length 2.54)
 				(name "LED_R_K"
 					(effects
@@ -335,7 +335,7 @@
 				)
 			)
 			(pin passive line
-				(at -10.16 -10.16 0)
+				(at -10.16 -15.24 0)
 				(length 2.54)
 				(name "LED_L_A"
 					(effects
@@ -353,7 +353,7 @@
 				)
 			)
 			(pin passive line
-				(at -10.16 -12.7 0)
+				(at -10.16 -20.32 0)
 				(length 2.54)
 				(name "LED_L_K"
 					(effects
@@ -371,7 +371,7 @@
 				)
 			)
 			(pin passive line
-				(at 5.08 -22.86 90)
+				(at 5.08 -30.48 90)
 				(length 2.54)
 				(name "SHIELD"
 					(effects
