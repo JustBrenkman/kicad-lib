@@ -1,0 +1,193 @@
+(footprint "BAT_Wireless_BWSMA-KE-P001_EdgeMount"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "BAT Wireless BWSMA-KE-P001 SMA jack, edge mount straddling a 1.6mm board. Origin at the board edge; legs from the drawing, p. 6, https://datasheet.lcsc.com/datasheet/pdf/b4f7aaba83295165fa8bc5302c54d3d3.pdf")
+	(tags "SMA edge mount end launch BAT Wireless")
+	(property "Reference" "REF**"
+		(at 0 -4.6 0)
+		(layer "F.SilkS")
+		(uuid "3430abaa-11d2-40cb-a501-e6ade3410b2d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "BAT_Wireless_BWSMA-KE-P001_EdgeMount"
+		(at 0 4.6 0)
+		(layer "F.Fab")
+		(uuid "0cd0af93-3381-4fe6-880f-9fde721bc4fb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "544050f1-7fd3-4c1b-8fb5-c0dfa16b87cb")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "263c7f52-d631-4ecd-abb1-eee6c71ec572")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0)
+			)
+		)
+	)
+	(attr smd)
+	(pad "1" smd rect
+		(at 2.35 0)
+		(size 4.3 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e2ec59b1-89a1-4761-adf8-8d675f504076")
+	)
+	(pad "2" smd rect
+		(at 2.35 -2.55)
+		(size 4.3 1.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e13217ea-a6c0-417a-a064-3ee002d90be0")
+	)
+	(pad "2" smd rect
+		(at 2.35 -2.55)
+		(size 4.3 1.3)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+		(uuid "2235d0e4-48ab-4ed4-b619-a619d17b8425")
+	)
+	(pad "2" smd rect
+		(at 2.35 2.55)
+		(size 4.3 1.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "08834b73-2cd3-40e1-8e4e-cc14b97eca5c")
+	)
+	(pad "2" smd rect
+		(at 2.35 2.55)
+		(size 4.3 1.3)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+		(uuid "3d50dfd2-ebde-43ea-958e-f6b523867850")
+	)
+	(fp_line
+		(start 0.2 3.45)
+		(end 4.75 3.45)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5ae061a3-69d7-4ec8-936b-97bd347edddb")
+	)
+	(fp_line
+		(start 0.2 -3.45)
+		(end 4.75 -3.45)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9c2f0754-9cba-4a40-816e-30ac87f643f1")
+	)
+	(fp_rect
+		(start -9.75 -3.5)
+		(end 4.75 3.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "77df8876-d069-4c2b-942b-f4b70007f1f1")
+	)
+	(fp_rect
+		(start 0 -3.5)
+		(end 4.75 3.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "B.CrtYd")
+		(uuid "2712d81b-a202-49d8-a038-92b7887c31da")
+	)
+	(fp_rect
+		(start -1.5 -3.25)
+		(end 0 3.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "fde55735-1a9f-4c55-8525-21e30f59eb66")
+	)
+	(fp_rect
+		(start -9.5 -3.125)
+		(end -1.5 3.125)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "ace4b6da-29c7-44d1-a484-58e16db59020")
+	)
+	(fp_line
+		(start 0 -4)
+		(end 0 4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "03a5c37c-1f2a-42f0-a72e-7367dd37d9b1")
+	)
+	(fp_text user "Board edge"
+		(at 0 -5 0)
+		(layer "Dwgs.User")
+		(uuid "e536e037-487a-4dfc-8968-e1e47903d42f")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.09)
+			)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at -5.5 0 0)
+		(layer "F.Fab")
+		(uuid "583dda12-e4cf-44a5-a84c-9c4779eaba30")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(embedded_fonts no)
+	(model "../../3dmodels/BAT_Wireless.3dshapes/BAT_Wireless_BWSMA-KE-P001_EdgeMount.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

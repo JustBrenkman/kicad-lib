@@ -11,3 +11,4 @@ DIO-0009-0062,BZT52C6V2S,TWGMC,"6.2V 200mW zener, SOD-323",Device:D_Zener_Small,
 DIO-0009-0120,MMSZ5242BS-7-F,Diodes Incorporated,"12V 200mW zener, SOD-323",Device:D_Zener_Small,Diode_SMD:D_SOD-323,https://datasheet.lcsc.com/datasheet/pdf/073edf23b0e02cfeb6a589873dbb1e03.pdf
 DIO-0010-0240,SMAZ24-13-F,Diodes Incorporated,"24V 1W zener, SMA",Device:D_Zener_Small,Diode_SMD:D_SMA,https://datasheet.lcsc.com/datasheet/pdf/cc6412513453b26615ae87468f11d42c.pdf
 DIO-0011-0001,MB6S-50MIL,MDD,"600V 1A bridge rectifier, 35A surge, MBS",Diode_Bridge:MB6S,Package_TO_SOT_SMD:TO-269AA,https://datasheet.lcsc.com/datasheet/pdf/d166b641999f7c4a86c69b88af3f89c6.pdf?productCode=C2487
+DIO-0012-0001,JVRS7S361KRF,JK-ET,"Varistor, 230V AC, 360V at 1mA, 1200A 8/20us, SMD 8.2x6.3mm",Device:Varistor,JK-ET:JK-ET_7S_3225,https://datasheet.lcsc.com/datasheet/pdf/b4864834ef10641f1bdb7863e8414101.pdf?productCode=C49002912
