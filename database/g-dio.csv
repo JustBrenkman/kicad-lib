@@ -12,3 +12,5 @@ DIO-0009-0120,MMSZ5242BS-7-F,Diodes Incorporated,"12V 200mW zener, SOD-323",Devi
 DIO-0010-0240,SMAZ24-13-F,Diodes Incorporated,"24V 1W zener, SMA",Device:D_Zener_Small,Diode_SMD:D_SMA,https://datasheet.lcsc.com/datasheet/pdf/cc6412513453b26615ae87468f11d42c.pdf
 DIO-0011-0001,MB6S-50MIL,MDD,"600V 1A bridge rectifier, 35A surge, MBS",Diode_Bridge:MB6S,Package_TO_SOT_SMD:TO-269AA,https://datasheet.lcsc.com/datasheet/pdf/d166b641999f7c4a86c69b88af3f89c6.pdf?productCode=C2487
 DIO-0012-0001,JVRS7S361KRF,JK-ET,"Varistor, 230V AC, 360V at 1mA, 1200A 8/20us, SMD 8.2x6.3mm",Device:Varistor,JK-ET:JK-ET_7S_3225,https://datasheet.lcsc.com/datasheet/pdf/b4864834ef10641f1bdb7863e8414101.pdf?productCode=C49002912
+DIO-0012-0002,RL1812A391K,RUILON,"Varistor, 250V AC, 390V at 1mA, 400A 8/20us, 675V at 10A, 1812",Device:Varistor,Resistor_SMD:R_1812_4532Metric,https://datasheet.lcsc.com/datasheet/pdf/c299e15799cb34a1fb2612a32904d00b.pdf?productCode=C2935539
+DIO-0013-0001,SMBJ58A,PAKER,"58V unidirectional TVS, 600W, 93.6V clamp, SMB",Device:D_Zener_Small,Diode_SMD:D_SMB,https://datasheet.lcsc.com/datasheet/pdf/879b6fb2d4491de6d51fa11450637f2d.pdf?productCode=C3012531
